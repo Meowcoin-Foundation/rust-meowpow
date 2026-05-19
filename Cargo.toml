@@ -1,0 +1,13 @@
+[package]
+name = "meowpow"
+version = "0.1.0"
+edition = "2021"
+description = "Rust implementation of Meowpow, the Meowcoin Proof-of-Work algorithm"
+license = "Apache-2.0"
+
+[lib]
+name = "meowpow"
+crate-type = ["lib"]
+
+[profile.release]
+opt-level = 3
